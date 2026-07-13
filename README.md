@@ -23,7 +23,7 @@ Create your own : planets, capitals, vocabulary, anything. Type items, set memor
 
 ## Play
 
-Open `index.html` in any browser. No build step, just serve the folder.
+Open The `index.html` in any browser. No build step, just serve the folder.
 
 ## Deploy
 
